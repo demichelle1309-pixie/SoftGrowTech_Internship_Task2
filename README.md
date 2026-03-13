@@ -45,7 +45,7 @@ Sentiment: Positive
 Sample Data
 
 A file named sample_tweets.txt is included in the repository containing example tweets that can be used to test the program.
-
+![alt text](image-1.png)
 ![alt text](image-2.png)
 
 2. Personality Prediction Through CV Analysis
